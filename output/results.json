@@ -1,0 +1,1311 @@
+{
+  "us-central1": {
+    "location": "Council Bluffs",
+    "published_cfe": 0.87,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 872181.0,
+          "unmatched_mwh": 1647819.0,
+          "total_load_mwh": 2520000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 872181.0,
+          "unmatched_mwh": 1647819.0,
+          "total_load_mwh": 2520000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 872181.0,
+          "unmatched_mwh": 1647819.0,
+          "total_load_mwh": 2520000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3024000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3024000.0,
+          "total_clean_gen_mwh": 13585667.0,
+          "num_deals": 6,
+          "total_capacity_mw": 3305.0
+        },
+        "B": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3024000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3024000.0,
+          "total_clean_gen_mwh": 13585667.0,
+          "num_deals": 6,
+          "total_capacity_mw": 3305.0
+        },
+        "C": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3024000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3024000.0,
+          "total_clean_gen_mwh": 13154204.0,
+          "num_deals": 6,
+          "total_capacity_mw": 3305.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3624000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3624000.0,
+          "total_clean_gen_mwh": 13585667.0,
+          "num_deals": 6,
+          "total_capacity_mw": 3305.0
+        },
+        "B": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3624000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3624000.0,
+          "total_clean_gen_mwh": 13585667.0,
+          "num_deals": 6,
+          "total_capacity_mw": 3305.0
+        },
+        "C": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3624000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3624000.0,
+          "total_clean_gen_mwh": 13154204.0,
+          "num_deals": 6,
+          "total_capacity_mw": 3305.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 1.0,
+      "gap_to_90_mwh": 0.0,
+      "status": "MEETS TARGET",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-central2": {
+    "location": "Iowa",
+    "published_cfe": 0.88,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 363409.0,
+          "unmatched_mwh": 686591.0,
+          "total_load_mwh": 1050000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 363409.0,
+          "unmatched_mwh": 686591.0,
+          "total_load_mwh": 1050000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 363409.0,
+          "unmatched_mwh": 686591.0,
+          "total_load_mwh": 1050000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 436090.0,
+          "unmatched_mwh": 823910.0,
+          "total_load_mwh": 1260000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 436090.0,
+          "unmatched_mwh": 823910.0,
+          "total_load_mwh": 1260000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 436090.0,
+          "unmatched_mwh": 823910.0,
+          "total_load_mwh": 1260000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 522616.0,
+          "unmatched_mwh": 987384.0,
+          "total_load_mwh": 1510000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 522616.0,
+          "unmatched_mwh": 987384.0,
+          "total_load_mwh": 1510000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3461,
+          "matched_mwh": 522616.0,
+          "unmatched_mwh": 987384.0,
+          "total_load_mwh": 1510000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.3461,
+      "gap_to_90_mwh": 836389.0,
+      "status": "GAP",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 1393982.0,
+          "required_mw": 548.7,
+          "annual_cost_usd": 51577322.0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 880409.0,
+          "required_mw": 111.7,
+          "annual_cost_usd": 70432758.0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 1079212.0,
+          "required_mw": 280.9,
+          "annual_cost_usd": 63133879.0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-east1": {
+    "location": "Moncks Corner",
+    "published_cfe": 0.31,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 997652.0,
+          "unmatched_mwh": 682348.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 997652.0,
+          "unmatched_mwh": 682348.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 997652.0,
+          "unmatched_mwh": 682348.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 1197182.0,
+          "unmatched_mwh": 818818.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 1197182.0,
+          "unmatched_mwh": 818818.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 1197182.0,
+          "unmatched_mwh": 818818.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 1434718.0,
+          "unmatched_mwh": 981282.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 1434718.0,
+          "unmatched_mwh": 981282.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.5938,
+          "matched_mwh": 1434718.0,
+          "unmatched_mwh": 981282.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.5938,
+      "gap_to_90_mwh": 739779.0,
+      "status": "GAP",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 1232965.0,
+          "required_mw": 485.3,
+          "annual_cost_usd": 45619705.0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 778715.0,
+          "required_mw": 98.8,
+          "annual_cost_usd": 62297179.0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 954554.0,
+          "required_mw": 248.4,
+          "annual_cost_usd": 55841383.0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-east2": {
+    "location": "Douglas County",
+    "published_cfe": 0.42,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 567333.0,
+          "unmatched_mwh": 1112667.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 567333.0,
+          "unmatched_mwh": 1112667.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 567333.0,
+          "unmatched_mwh": 1112667.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 680800.0,
+          "unmatched_mwh": 1335200.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 680800.0,
+          "unmatched_mwh": 1335200.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 680800.0,
+          "unmatched_mwh": 1335200.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 815879.0,
+          "unmatched_mwh": 1600121.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 815879.0,
+          "unmatched_mwh": 1600121.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3377,
+          "matched_mwh": 815879.0,
+          "unmatched_mwh": 1600121.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.3377,
+      "gap_to_90_mwh": 1358517.0,
+      "status": "GAP",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 2264195.0,
+          "required_mw": 891.3,
+          "annual_cost_usd": 83775215.0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 1430018.0,
+          "required_mw": 181.4,
+          "annual_cost_usd": 114401432.0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 1752925.0,
+          "required_mw": 456.2,
+          "annual_cost_usd": 102546122.0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-east4": {
+    "location": "Northern Virginia",
+    "published_cfe": 0.62,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.4505,
+          "matched_mwh": 1702834.0,
+          "unmatched_mwh": 2077166.0,
+          "total_load_mwh": 3780000.0,
+          "total_clean_gen_mwh": 219219.0,
+          "num_deals": 1,
+          "total_capacity_mw": 71.5
+        },
+        "B": {
+          "cfe_pct": 0.4504,
+          "matched_mwh": 1702418.0,
+          "unmatched_mwh": 2077582.0,
+          "total_load_mwh": 3780000.0,
+          "total_clean_gen_mwh": 219219.0,
+          "num_deals": 1,
+          "total_capacity_mw": 71.5
+        },
+        "C": {
+          "cfe_pct": 0.4487,
+          "matched_mwh": 1696045.0,
+          "unmatched_mwh": 2083955.0,
+          "total_load_mwh": 3780000.0,
+          "total_clean_gen_mwh": 208258.0,
+          "num_deals": 1,
+          "total_capacity_mw": 71.5
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 4536000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 4536000.0,
+          "total_clean_gen_mwh": 7069539.0,
+          "num_deals": 4,
+          "total_capacity_mw": 2631.5
+        },
+        "B": {
+          "cfe_pct": 0.9394,
+          "matched_mwh": 4261267.0,
+          "unmatched_mwh": 274733.0,
+          "total_load_mwh": 4536000.0,
+          "total_clean_gen_mwh": 7069539.0,
+          "num_deals": 4,
+          "total_capacity_mw": 2631.5
+        },
+        "C": {
+          "cfe_pct": 0.9316,
+          "matched_mwh": 4225766.0,
+          "unmatched_mwh": 310234.0,
+          "total_load_mwh": 4536000.0,
+          "total_clean_gen_mwh": 6716062.0,
+          "num_deals": 4,
+          "total_capacity_mw": 2631.5
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 5436000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 5436000.0,
+          "total_clean_gen_mwh": 7069539.0,
+          "num_deals": 4,
+          "total_capacity_mw": 2631.5
+        },
+        "B": {
+          "cfe_pct": 0.9087,
+          "matched_mwh": 4939960.0,
+          "unmatched_mwh": 496040.0,
+          "total_load_mwh": 5436000.0,
+          "total_clean_gen_mwh": 7069539.0,
+          "num_deals": 4,
+          "total_capacity_mw": 2631.5
+        },
+        "C": {
+          "cfe_pct": 0.8982,
+          "matched_mwh": 4882412.0,
+          "unmatched_mwh": 553588.0,
+          "total_load_mwh": 5436000.0,
+          "total_clean_gen_mwh": 6716062.0,
+          "num_deals": 4,
+          "total_capacity_mw": 2631.5
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.8982,
+      "gap_to_90_mwh": 9785.0,
+      "status": "GAP",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 16308.0,
+          "required_mw": 6.4,
+          "annual_cost_usd": 603408.0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 10300.0,
+          "required_mw": 1.3,
+          "annual_cost_usd": 824000.0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 12626.0,
+          "required_mw": 3.3,
+          "annual_cost_usd": 738610.0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-east5": {
+    "location": "Columbus",
+    "published_cfe": 0.62,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.4167,
+          "matched_mwh": 699979.0,
+          "unmatched_mwh": 980021.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.4167,
+          "matched_mwh": 699979.0,
+          "unmatched_mwh": 980021.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.4167,
+          "matched_mwh": 699979.0,
+          "unmatched_mwh": 980021.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.5003,
+          "matched_mwh": 1008609.0,
+          "unmatched_mwh": 1007391.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 289080.0,
+          "num_deals": 1,
+          "total_capacity_mw": 150.0
+        },
+        "B": {
+          "cfe_pct": 0.4997,
+          "matched_mwh": 1007361.0,
+          "unmatched_mwh": 1008639.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 289080.0,
+          "num_deals": 1,
+          "total_capacity_mw": 150.0
+        },
+        "C": {
+          "cfe_pct": 0.4997,
+          "matched_mwh": 1007361.0,
+          "unmatched_mwh": 1008639.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 289080.0,
+          "num_deals": 1,
+          "total_capacity_mw": 150.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.4865,
+          "matched_mwh": 1175270.0,
+          "unmatched_mwh": 1240730.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 289080.0,
+          "num_deals": 1,
+          "total_capacity_mw": 150.0
+        },
+        "B": {
+          "cfe_pct": 0.4859,
+          "matched_mwh": 1174023.0,
+          "unmatched_mwh": 1241977.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 289080.0,
+          "num_deals": 1,
+          "total_capacity_mw": 150.0
+        },
+        "C": {
+          "cfe_pct": 0.4859,
+          "matched_mwh": 1174023.0,
+          "unmatched_mwh": 1241977.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 289080.0,
+          "num_deals": 1,
+          "total_capacity_mw": 150.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.4859,
+      "gap_to_90_mwh": 1000466.0,
+      "status": "GAP",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 1667443.0,
+          "required_mw": 656.4,
+          "annual_cost_usd": 61695403.0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 1053122.0,
+          "required_mw": 133.6,
+          "annual_cost_usd": 84249768.0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 1290924.0,
+          "required_mw": 335.9,
+          "annual_cost_usd": 75519046.0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-south1": {
+    "location": "Dallas",
+    "published_cfe": 0.94,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.4404,
+          "matched_mwh": 1387202.0,
+          "unmatched_mwh": 1762798.0,
+          "total_load_mwh": 3150000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.4404,
+          "matched_mwh": 1387202.0,
+          "unmatched_mwh": 1762798.0,
+          "total_load_mwh": 3150000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.4404,
+          "matched_mwh": 1387202.0,
+          "unmatched_mwh": 1762798.0,
+          "total_load_mwh": 3150000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3780000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3780000.0,
+          "total_clean_gen_mwh": 13348050.0,
+          "num_deals": 10,
+          "total_capacity_mw": 4742.0
+        },
+        "B": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3780000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3780000.0,
+          "total_clean_gen_mwh": 13348050.0,
+          "num_deals": 10,
+          "total_capacity_mw": 4742.0
+        },
+        "C": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 3780000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 3780000.0,
+          "total_clean_gen_mwh": 13348050.0,
+          "num_deals": 10,
+          "total_capacity_mw": 4742.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 4530000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 4530000.0,
+          "total_clean_gen_mwh": 13348050.0,
+          "num_deals": 10,
+          "total_capacity_mw": 4742.0
+        },
+        "B": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 4530000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 4530000.0,
+          "total_clean_gen_mwh": 13348050.0,
+          "num_deals": 10,
+          "total_capacity_mw": 4742.0
+        },
+        "C": {
+          "cfe_pct": 1.0,
+          "matched_mwh": 4530000.0,
+          "unmatched_mwh": 0.0,
+          "total_load_mwh": 4530000.0,
+          "total_clean_gen_mwh": 13348050.0,
+          "num_deals": 10,
+          "total_capacity_mw": 4742.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 1.0,
+      "gap_to_90_mwh": 0.0,
+      "status": "MEETS TARGET",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-west1": {
+    "location": "The Dalles",
+    "published_cfe": 0.87,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 1955692.0,
+          "unmatched_mwh": 144308.0,
+          "total_load_mwh": 2100000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 1955692.0,
+          "unmatched_mwh": 144308.0,
+          "total_load_mwh": 2100000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 1955692.0,
+          "unmatched_mwh": 144308.0,
+          "total_load_mwh": 2100000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 2346830.0,
+          "unmatched_mwh": 173170.0,
+          "total_load_mwh": 2520000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 2346830.0,
+          "unmatched_mwh": 173170.0,
+          "total_load_mwh": 2520000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 2346830.0,
+          "unmatched_mwh": 173170.0,
+          "total_load_mwh": 2520000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 2812471.0,
+          "unmatched_mwh": 207529.0,
+          "total_load_mwh": 3020000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 2812471.0,
+          "unmatched_mwh": 207529.0,
+          "total_load_mwh": 3020000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.9313,
+          "matched_mwh": 2812471.0,
+          "unmatched_mwh": 207529.0,
+          "total_load_mwh": 3020000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.9313,
+      "gap_to_90_mwh": 0.0,
+      "status": "MEETS TARGET",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-west2": {
+    "location": "Los Angeles",
+    "published_cfe": 0.63,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 588303.0,
+          "unmatched_mwh": 461697.0,
+          "total_load_mwh": 1050000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 588303.0,
+          "unmatched_mwh": 461697.0,
+          "total_load_mwh": 1050000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 588303.0,
+          "unmatched_mwh": 461697.0,
+          "total_load_mwh": 1050000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 705964.0,
+          "unmatched_mwh": 554036.0,
+          "total_load_mwh": 1260000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 705964.0,
+          "unmatched_mwh": 554036.0,
+          "total_load_mwh": 1260000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 705964.0,
+          "unmatched_mwh": 554036.0,
+          "total_load_mwh": 1260000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 846036.0,
+          "unmatched_mwh": 663964.0,
+          "total_load_mwh": 1510000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 846036.0,
+          "unmatched_mwh": 663964.0,
+          "total_load_mwh": 1510000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.5603,
+          "matched_mwh": 846036.0,
+          "unmatched_mwh": 663964.0,
+          "total_load_mwh": 1510000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.5603,
+      "gap_to_90_mwh": 512947.0,
+      "status": "GAP",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 854912.0,
+          "required_mw": 336.5,
+          "annual_cost_usd": 31631732.0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 539944.0,
+          "required_mw": 68.5,
+          "annual_cost_usd": 43195537.0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 661867.0,
+          "required_mw": 172.2,
+          "annual_cost_usd": 38719225.0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-west3": {
+    "location": "Salt Lake City",
+    "published_cfe": 0.33,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 213934.0,
+          "unmatched_mwh": 416066.0,
+          "total_load_mwh": 630000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 213934.0,
+          "unmatched_mwh": 416066.0,
+          "total_load_mwh": 630000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 213934.0,
+          "unmatched_mwh": 416066.0,
+          "total_load_mwh": 630000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 256721.0,
+          "unmatched_mwh": 499279.0,
+          "total_load_mwh": 756000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 256721.0,
+          "unmatched_mwh": 499279.0,
+          "total_load_mwh": 756000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 256721.0,
+          "unmatched_mwh": 499279.0,
+          "total_load_mwh": 756000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 307658.0,
+          "unmatched_mwh": 598342.0,
+          "total_load_mwh": 906000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "B": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 307658.0,
+          "unmatched_mwh": 598342.0,
+          "total_load_mwh": 906000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        },
+        "C": {
+          "cfe_pct": 0.3396,
+          "matched_mwh": 307658.0,
+          "unmatched_mwh": 598342.0,
+          "total_load_mwh": 906000.0,
+          "total_clean_gen_mwh": 0.0,
+          "num_deals": 0,
+          "total_capacity_mw": 0.0
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.3396,
+      "gap_to_90_mwh": 507722.0,
+      "status": "GAP",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 846203.0,
+          "required_mw": 333.1,
+          "annual_cost_usd": 31309523.0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 534444.0,
+          "required_mw": 67.8,
+          "annual_cost_usd": 42755537.0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 655125.0,
+          "required_mw": 170.5,
+          "annual_cost_usd": 38324822.0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  },
+  "us-west4": {
+    "location": "Las Vegas",
+    "published_cfe": 0.64,
+    "snapshots": {
+      "2024": {
+        "A": {
+          "cfe_pct": 0.3537,
+          "matched_mwh": 594258.0,
+          "unmatched_mwh": 1085742.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 27594.0,
+          "num_deals": 1,
+          "total_capacity_mw": 3.5
+        },
+        "B": {
+          "cfe_pct": 0.3539,
+          "matched_mwh": 594487.0,
+          "unmatched_mwh": 1085513.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 27594.0,
+          "num_deals": 1,
+          "total_capacity_mw": 3.5
+        },
+        "C": {
+          "cfe_pct": 0.3539,
+          "matched_mwh": 594487.0,
+          "unmatched_mwh": 1085513.0,
+          "total_load_mwh": 1680000.0,
+          "total_clean_gen_mwh": 27594.0,
+          "num_deals": 1,
+          "total_capacity_mw": 3.5
+        }
+      },
+      "2027": {
+        "A": {
+          "cfe_pct": 0.6474,
+          "matched_mwh": 1305220.0,
+          "unmatched_mwh": 710780.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 934254.0,
+          "num_deals": 2,
+          "total_capacity_mw": 118.5
+        },
+        "B": {
+          "cfe_pct": 0.6513,
+          "matched_mwh": 1312953.0,
+          "unmatched_mwh": 703047.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 934254.0,
+          "num_deals": 2,
+          "total_capacity_mw": 118.5
+        },
+        "C": {
+          "cfe_pct": 0.6513,
+          "matched_mwh": 1312953.0,
+          "unmatched_mwh": 703047.0,
+          "total_load_mwh": 2016000.0,
+          "total_clean_gen_mwh": 934254.0,
+          "num_deals": 2,
+          "total_capacity_mw": 118.5
+        }
+      },
+      "2030": {
+        "A": {
+          "cfe_pct": 0.9186,
+          "matched_mwh": 2219441.0,
+          "unmatched_mwh": 196559.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 2116854.0,
+          "num_deals": 3,
+          "total_capacity_mw": 268.5
+        },
+        "B": {
+          "cfe_pct": 0.9259,
+          "matched_mwh": 2236962.0,
+          "unmatched_mwh": 179038.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 2116854.0,
+          "num_deals": 3,
+          "total_capacity_mw": 268.5
+        },
+        "C": {
+          "cfe_pct": 0.9259,
+          "matched_mwh": 2236962.0,
+          "unmatched_mwh": 179038.0,
+          "total_load_mwh": 2416000.0,
+          "total_clean_gen_mwh": 2116854.0,
+          "num_deals": 3,
+          "total_capacity_mw": 268.5
+        }
+      }
+    },
+    "gap_analysis": {
+      "target_cfe": 0.9,
+      "current_cfe_c30": 0.9259,
+      "gap_to_90_mwh": 0.0,
+      "status": "MEETS TARGET",
+      "strategies": {
+        "solar_wind_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 61.67
+        },
+        "firm_clean_only": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 84.21
+        },
+        "optimal_blend": {
+          "required_mwh": 0,
+          "required_mw": 0,
+          "annual_cost_usd": 0,
+          "cost_per_matched_mwh": 75.48
+        }
+      }
+    }
+  }
+}

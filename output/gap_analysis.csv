@@ -1,0 +1,34 @@
+cloud_region,location,strategy,gap_to_90_mwh,required_new_mwh,required_new_mw,annual_cost_usd,cost_per_matched_mwh,matching_efficiency,status
+us-central1,Council Bluffs,solar_wind_only,0.0,0.0,0.0,0.0,61.66666666666667,0.6,MEETS TARGET
+us-central1,Council Bluffs,firm_clean_only,0.0,0.0,0.0,0.0,84.21052631578948,0.95,MEETS TARGET
+us-central1,Council Bluffs,optimal_blend,0.0,0.0,0.0,0.0,75.48387096774195,0.7749999999999999,MEETS TARGET
+us-central2,Iowa,solar_wind_only,836389.0,1393982.0,548.7,51577322.0,61.67,0.6,GAP
+us-central2,Iowa,firm_clean_only,836389.0,880409.0,111.7,70432758.0,84.21,0.95,GAP
+us-central2,Iowa,optimal_blend,836389.0,1079212.0,280.9,63133879.0,75.48,0.7749999999999999,GAP
+us-east1,Moncks Corner,solar_wind_only,739779.0,1232965.0,485.3,45619705.0,61.67,0.6,GAP
+us-east1,Moncks Corner,firm_clean_only,739779.0,778715.0,98.8,62297179.0,84.21,0.95,GAP
+us-east1,Moncks Corner,optimal_blend,739779.0,954554.0,248.4,55841383.0,75.48,0.7749999999999999,GAP
+us-east2,Douglas County,solar_wind_only,1358517.0,2264195.0,891.3,83775215.0,61.67,0.6,GAP
+us-east2,Douglas County,firm_clean_only,1358517.0,1430018.0,181.4,114401432.0,84.21,0.95,GAP
+us-east2,Douglas County,optimal_blend,1358517.0,1752925.0,456.2,102546122.0,75.48,0.7749999999999999,GAP
+us-east4,Northern Virginia,solar_wind_only,9785.0,16308.0,6.4,603408.0,61.67,0.6,GAP
+us-east4,Northern Virginia,firm_clean_only,9785.0,10300.0,1.3,824000.0,84.21,0.95,GAP
+us-east4,Northern Virginia,optimal_blend,9785.0,12626.0,3.3,738610.0,75.48,0.7749999999999999,GAP
+us-east5,Columbus,solar_wind_only,1000466.0,1667443.0,656.4,61695403.0,61.67,0.6,GAP
+us-east5,Columbus,firm_clean_only,1000466.0,1053122.0,133.6,84249768.0,84.21,0.95,GAP
+us-east5,Columbus,optimal_blend,1000466.0,1290924.0,335.9,75519046.0,75.48,0.7749999999999999,GAP
+us-south1,Dallas,solar_wind_only,0.0,0.0,0.0,0.0,61.66666666666667,0.6,MEETS TARGET
+us-south1,Dallas,firm_clean_only,0.0,0.0,0.0,0.0,84.21052631578948,0.95,MEETS TARGET
+us-south1,Dallas,optimal_blend,0.0,0.0,0.0,0.0,75.48387096774195,0.7749999999999999,MEETS TARGET
+us-west1,The Dalles,solar_wind_only,0.0,0.0,0.0,0.0,61.66666666666667,0.6,MEETS TARGET
+us-west1,The Dalles,firm_clean_only,0.0,0.0,0.0,0.0,84.21052631578948,0.95,MEETS TARGET
+us-west1,The Dalles,optimal_blend,0.0,0.0,0.0,0.0,75.48387096774195,0.7749999999999999,MEETS TARGET
+us-west2,Los Angeles,solar_wind_only,512947.0,854912.0,336.5,31631732.0,61.67,0.6,GAP
+us-west2,Los Angeles,firm_clean_only,512947.0,539944.0,68.5,43195537.0,84.21,0.95,GAP
+us-west2,Los Angeles,optimal_blend,512947.0,661867.0,172.2,38719225.0,75.48,0.7749999999999999,GAP
+us-west3,Salt Lake City,solar_wind_only,507722.0,846203.0,333.1,31309523.0,61.67,0.6,GAP
+us-west3,Salt Lake City,firm_clean_only,507722.0,534444.0,67.8,42755537.0,84.21,0.95,GAP
+us-west3,Salt Lake City,optimal_blend,507722.0,655125.0,170.5,38324822.0,75.48,0.7749999999999999,GAP
+us-west4,Las Vegas,solar_wind_only,0.0,0.0,0.0,0.0,61.66666666666667,0.6,MEETS TARGET
+us-west4,Las Vegas,firm_clean_only,0.0,0.0,0.0,0.0,84.21052631578948,0.95,MEETS TARGET
+us-west4,Las Vegas,optimal_blend,0.0,0.0,0.0,0.0,75.48387096774195,0.7749999999999999,MEETS TARGET
